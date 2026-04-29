@@ -1,0 +1,10 @@
+/jobs/
+jobs.example/*/workdir/*
+jobs.example/*/logs/*
+!jobs.example/*/workdir/.gitkeep
+!jobs.example/*/logs/.gitkeep
+!jobs.example/*/inputs/.gitkeep
+*.swp
+.DS_Store
+*.fail-*
+.last-health

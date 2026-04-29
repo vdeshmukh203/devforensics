@@ -1,0 +1,9 @@
+[Unit]
+Description=devforensics watch trigger: %i
+
+[Path]
+PathChanged=%h/jobs/%i/inputs
+Unit=claude-job@%i.service
+
+[Install]
+WantedBy=default.target

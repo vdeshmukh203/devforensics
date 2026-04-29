@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite as below."
+title: devforensics
+authors:
+  - family-names: Deshmukh
+    given-names: V
+version: 0.1.0
+date-released: 2026-04-29
+license: Apache-2.0
+repository-code: "https://github.com/vdeshmukh203/devforensics"

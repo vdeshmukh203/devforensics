@@ -32,7 +32,7 @@ PAYLOAD=$(jq -nc \
   --arg pv "$PV" \
   '{ts:$ts, job:$job, prompt_hash:$ph, output_hash:$oh, prev_hash:$pv}')
 
-TH=$(printf '%s' "$PAYLOAD" | sha256sum | awk '{print $1}')
+TH=$(printf '%s\n' "$PAYLOAD" | sha256sum | awk '{print $1}')
 
 printf '%s' "$PAYLOAD" \
   | jq -c --arg th "$TH" '. + {this_hash:$th}' \

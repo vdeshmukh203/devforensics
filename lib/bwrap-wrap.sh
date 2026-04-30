@@ -36,7 +36,9 @@ ARGS=(
 )
 
 for p in /bin /sbin /lib /lib64; do
-  if [[ -e "$p" && ! -L "$p" ]]; then
+  if [[ -L "$p" ]]; then
+    ARGS+=(--symlink "$(readlink -f "$p")" "$p")
+  elif [[ -e "$p" ]]; then
     ARGS+=(--ro-bind "$p" "$p")
   fi
 done
